@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinControl | Dashboard Financeiro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+    <main class="mx-auto flex min-h-screen w-full max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6 lg:px-8">
+        <!-- Cabecalho -->
+        <header class="dashboard-panel flex flex-col gap-5 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+            <div>
+                <p class="mb-2 text-sm font-medium uppercase tracking-widest text-emerald-300">FinControl</p>
+                <h1 class="text-3xl font-bold text-white sm:text-4xl">Dashboard financeiro</h1>
+                <p class="mt-2 max-w-2xl text-sm leading-6 text-slate-300 sm:text-base">
+                    Controle seus gastos, acompanhe metas e tome melhores decisões para sua vida financeira.
+                </p>
+            </div>
+
+            <a href="#" class="action-button inline-flex w-full items-center justify-center rounded-lg px-5 py-3 text-sm font-semibold text-slate-950 sm:w-auto">
+                + Adicionar gasto
+            </a>
+        </header>
+
+        <!-- Cards de resumo financeiro -->
+        <section class="grid gap-4 md:grid-cols-3">
+            <article class="summary-card p-5">
+                <p class="text-sm font-medium text-slate-400">Saldo atual</p>
+                <h2 class="mt-3 text-3xl font-bold text-white">R$ 8.420,00</h2>
+                <p class="mt-3 text-sm text-emerald-300">+12% em relação ao mês anterior</p>
+            </article>
+
+            <article class="summary-card p-5">
+                <p class="text-sm font-medium text-slate-400">Entradas</p>
+                <h2 class="mt-3 text-3xl font-bold text-emerald-300">R$ 5.750,00</h2>
+                <p class="mt-3 text-sm text-slate-300">Salário, freelas e rendimentos</p>
+            </article>
+
+            <article class="summary-card p-5">
+                <p class="text-sm font-medium text-slate-400">Saidas</p>
+                <h2 class="mt-3 text-3xl font-bold text-cyan-300">R$ 2.180,00</h2>
+                <p class="mt-3 text-sm text-slate-300">Contas, mercado e assinaturas</p>
+            </article>
+        </section>
+
+        <section class="grid gap-6 lg:grid-cols-3">
+            <!-- Ultimas transacoes -->
+            <div class="dashboard-panel p-5 lg:col-span-2 sm:p-6">
+                <div class="mb-5 flex items-center justify-between gap-4">
+                    <div>
+                        <p class="text-sm font-medium uppercase tracking-widest text-cyan-300">Movimentações</p>
+                        <h2 class="mt-1 text-2xl font-bold text-white">Ultimas transações</h2>
+                    </div>
+                    <span class="rounded-full border border-slate-700 px-3 py-1 text-xs text-slate-300">Junho</span>
+                </div>
+
+                <div class="space-y-3">
+                    <div class="transaction-row">
+                        <div>
+                            <p class="font-semibold text-white">Salário mensal</p>
+                            <p class="text-sm text-slate-400">Entrada - Hoje</p>
+                        </div>
+                        <strong class="text-emerald-300">+ R$ 4.800,00</strong>
+                    </div>
+
+                    <div class="transaction-row">
+                        <div>
+                            <p class="font-semibold text-white">Supermercado</p>
+                            <p class="text-sm text-slate-400">Alimentação - Ontem</p>
+                        </div>
+                        <strong class="text-cyan-300">- R$ 286,40</strong>
+                    </div>
+
+                    <div class="transaction-row">
+                        <div>
+                            <p class="font-semibold text-white">Assinaturas digitais</p>
+                            <p class="text-sm text-slate-400">Serviços - 16 jun</p>
+                        </div>
+                        <strong class="text-cyan-300">- R$ 79,90</strong>
+                    </div>
+
+                    <div class="transaction-row">
+                        <div>
+                            <p class="font-semibold text-white">Freelance landing page</p>
+                            <p class="text-sm text-slate-400">Entrada - 14 jun</p>
+                        </div>
+                        <strong class="text-emerald-300">+ R$ 950,00</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Meta financeira -->
+            <aside class="dashboard-panel p-5 sm:p-6">
+                <p class="text-sm font-medium uppercase tracking-widest text-emerald-300">Meta financeira</p>
+                <h2 class="mt-1 text-2xl font-bold text-white">Reserva de emergência</h2>
+                <p class="mt-3 text-sm leading-6 text-slate-300">
+                    Você já juntou R$ 7.200,00 de uma meta de R$ 10.000,00.
+                </p>
+
+                <div class="mt-6">
+                    <div class="mb-2 flex items-center justify-between text-sm">
+                        <span class="text-slate-300">Progresso</span>
+                        <span class="font-semibold text-emerald-300">72%</span>
+                    </div>
+                    <div class="h-3 overflow-hidden rounded-full bg-slate-800">
+                        <div class="progress-bar h-full w-[72%] rounded-full"></div>
+                    </div>
+                </div>
+
+                <div class="mt-6 rounded-lg border border-emerald-400/20 bg-emerald-400/10 p-4">
+                    <p class="text-sm font-semibold text-emerald-200">Dica inteligente</p>
+                    <p class="mt-2 text-sm leading-6 text-slate-300">
+                        Se você guardar R$ 700,00 por mês, sua reserva sera concluida em aproximadamente 4 meses.
+                    </p>
+                </div>
+            </aside>
+        </section>
+    </main>
+</body>
+</html>
